@@ -8,6 +8,21 @@ To verify otp, the demo otp's are generated in the consoles of user browser, ope
 
 User input validations are also setup to prevent users to enter wrong details.
 
+## 📸 Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### OTP Verification Page
+![OTP Page](screenshots/verify.png)
+
+### Firestore Collection
+![OTP Logs](screenshots/database.png)
+
+### successful login
+![Logged-in](screenshots/logged-in.png)
+
+
 ## To run the project:-
 
 ### `npm start`
